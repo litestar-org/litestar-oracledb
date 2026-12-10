@@ -27,15 +27,13 @@ extensions = [
     "docs.fix_missing_references",
     "sphinx_copybutton",
     "sphinx.ext.todo",
-    "sphinx.ext.viewcode",
     "sphinx_click",
-    "sphinx_toolbox.collapse",
     "sphinx_design",
 ]
 
 intersphinx_mapping = {
     "python": ("https://docs.python.org/3", None),
-    "oracledb": ("https://magicstack.github.io/oracledb/current/", None),
+    "oracledb": ("https://python-oracledb.readthedocs.io/en/latest/", None),
     "litestar": ("https://docs.litestar.dev/latest/", None),
 }
 PY_CLASS = "py:class"
@@ -79,75 +77,28 @@ autosectionlabel_prefix_document = True
 
 todo_include_todos = True
 
-templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 # -- Style configuration -----------------------------------------------------
 html_theme = "shibuya"
-html_static_path = ["_static"]
-html_css_files = ["css/custom.css"]
+html_title = "Litestar OracleDB"
+html_short_title = project
 html_show_sourcelink = True
-html_title = "Docs"
-html_favicon = "_static/logo.png"
-html_logo = "_static/logo.png"
 html_context = {
     "source_type": "github",
     "source_user": "litestar-org",
-    "source_repo": project.replace("_", "-"),
-}
-
-brand_colors = {
-    "--brand-primary": {"rgb": "245, 0, 87", "hex": "#f50057"},
-    "--brand-secondary": {"rgb": "32, 32, 32", "hex": "#202020"},
-    "--brand-tertiary": {"rgb": "161, 173, 161", "hex": "#A1ADA1"},
-    "--brand-green": {"rgb": "0, 245, 151", "hex": "#00f597"},
-    "--brand-alert": {"rgb": "243, 96, 96", "hex": "#f36060"},
-    "--brand-dark": {"rgb": "0, 0, 0", "hex": "#000000"},
-    "--brand-light": {"rgb": "235, 221, 221", "hex": "#ebdddd"},
+    "source_repo": "litestar-oracledb",
+    "current_version": "latest",
+    "version": release,
 }
 
 html_theme_options = {
-    "logo_target": "/",
-    "announcement": "This documentation is currently under development.",
+    "accent_color": "amber",
     "github_url": "https://github.com/litestar-org/litestar-oracledb",
+    "navigation_with_keys": True,
+    "globaltoc_expand_depth": 1,
     "nav_links": [
-        {"title": "Home", "url": "https://litestar-org.github.io/litesatr-oracledb/"},
-        {"title": "Docs", "url": "https://litestar-org.github.io/litesatr-oracledb/latest/"},
-        {"title": "Code", "url": "https://github.com/litestar-org/litestar-oracledb"},
+        {"title": "Usage", "url": "usage/index"},
+        {"title": "Reference", "url": "reference/index"},
     ],
-    "light_css_variables": {
-        # RGB
-        "--sy-rc-theme": brand_colors["--brand-primary"]["rgb"],
-        "--sy-rc-text": brand_colors["--brand-primary"]["rgb"],
-        "--sy-rc-invert": brand_colors["--brand-primary"]["rgb"],
-        # "--sy-rc-bg": brand_colors["--brand-secondary"]["rgb"],
-        # Hex
-        "--sy-c-link": brand_colors["--brand-secondary"]["hex"],
-        # "--sy-c-foot-bg": "#191919",
-        "--sy-c-foot-divider": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-foot-text": brand_colors["--brand-dark"]["hex"],
-        "--sy-c-bold": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-heading": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-text-weak": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-text": brand_colors["--brand-dark"]["hex"],
-        "--sy-c-bg-weak": brand_colors["--brand-dark"]["rgb"],
-    },
-    "dark_css_variables": {
-        # RGB
-        "--sy-rc-theme": brand_colors["--brand-primary"]["rgb"],
-        "--sy-rc-text": brand_colors["--brand-primary"]["rgb"],
-        "--sy-rc-invert": brand_colors["--brand-primary"]["rgb"],
-        "--sy-rc-bg": brand_colors["--brand-dark"]["rgb"],
-        # Hex
-        "--sy-c-link": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-foot-bg": brand_colors["--brand-dark"]["hex"],
-        "--sy-c-foot-divider": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-foot-text": brand_colors["--brand-light"]["hex"],
-        "--sy-c-bold": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-heading": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-text-weak": brand_colors["--brand-primary"]["hex"],
-        "--sy-c-text": brand_colors["--brand-light"]["hex"],
-        "--sy-c-bg-weak": brand_colors["--brand-dark"]["hex"],
-        "--sy-c-bg": brand_colors["--brand-primary"]["hex"],
-    },
 }

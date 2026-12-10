@@ -1,17 +1,9 @@
-================
-Litestar Asyncpg
-================
+=================
+Litestar OracleDB
+=================
 
-Litestar Asyncpg is a plugin to make managing and creating database sessions easier for Litestar applications.
-
-If you are using SQLAlchemy, you most likely want to use the SQLAlchemy Plugin.  However, if you are not using an ORM or need a simple tool to manage `oracledb` connections, this plugin is for you.
-
-.. seealso:: It is built on:
-
-    * `SQLAlchemy <https://www.sqlalchemy.org/>`_
-    * `msgspec <https://jcristharif.com/msgspec/>`_
-    * `Alembic <https://alembic.sqlalchemy.org/en/latest/>`_
-    * `Typing Extensions <https://typing-extensions.readthedocs.io/en/latest/>`_
+Litestar OracleDB provides Oracle Database connections and pools for Litestar
+applications using the `python-oracledb driver <https://python-oracledb.readthedocs.io/en/latest/>`_.
 
 Installation
 ------------
@@ -49,7 +41,7 @@ Usage
 
 .. toctree::
     :titlesonly:
-    :caption: Litestar Asyncpg Documentation
+    :caption: Litestar OracleDB Documentation
     :hidden:
 
     usage/index
@@ -60,5 +52,4 @@ Usage
     :caption: Development
     :hidden:
 
-    changelog
     contribution-guide
