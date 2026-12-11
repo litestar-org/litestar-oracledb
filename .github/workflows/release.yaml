@@ -52,6 +52,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       id-token: write
+    environment: release
     steps:
       - uses: actions/download-artifact@v4
         with:
